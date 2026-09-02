@@ -1,12 +1,10 @@
-# 🚀 Node-SQL
+ Node-SQL
 
 A backend application built using **Node.js and MySQL** to practice and implement **CRUD operations** and **REST APIs**.
 
 This project demonstrates how a Node.js server can interact with a MySQL database to perform operations such as creating, reading, updating, and deleting data.
 
----
-
-## 📌 Features
+ Features
 
 - 🔹 Node.js backend
 - 🔹 MySQL database integration
@@ -16,8 +14,6 @@ This project demonstrates how a Node.js server can interact with a MySQL databas
 - 🔹 Server-side application development
 - 🔹 Dynamic views using EJS
 - 🔹 Organized project structure
-
----
 
 ## 🛠️ Technologies Used
 
@@ -31,9 +27,7 @@ This project demonstrates how a Node.js server can interact with a MySQL databas
 | **SQL** | Database queries |
 | **npm** | Package management |
 
----
-
-## 📂 Project Structure
+Project Structure
 
 ```text
 Node-SQL/
