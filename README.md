@@ -15,7 +15,7 @@ This project demonstrates how a Node.js server can interact with a MySQL databas
 - 🔹 Dynamic views using EJS
 - 🔹 Organized project structure
 
-## 🛠️ Technologies Used
+Technologies Used
 
 | Technology | Purpose |
 |------------|---------|
